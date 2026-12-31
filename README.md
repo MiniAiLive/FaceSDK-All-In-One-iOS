@@ -203,7 +203,7 @@ We are happy to help with licensing, setup and integration.
 
 - **Email:** [info@miniai.live](mailto:info@miniai.live)
 - **Website:** [https://miniai.live](https://miniai.live)
-- **API:** [https://miniai.live](https://api-service.miniai.live/)
+- **API:** [https://api-service.miniai.live/](https://api-service.miniai.live/)
 
 When you report a problem, please include your Bundle Identifier, your iOS and Xcode versions, and a screenshot of the message. This helps us answer you sooner.
 
