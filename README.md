@@ -4,6 +4,8 @@ Thank you for choosing MiniAi.Live. This guide explains how to set up the sample
 
 **Version:** 3.0.0
 
+- [ ] Download the [Latest Full Code SDK (recommended)](https://drive.google.com/file/d/1oONv5GKlmIeXlVQI_DkkPd5N6RGz3l3o/view?usp=sharing).
+
 ## Quick start
 
 1. Open the project in Xcode and set your own **Bundle Identifier**.
@@ -173,6 +175,7 @@ We are happy to help with licensing, setup and integration.
 
 - **Email:** [info@miniai.live](mailto:info@miniai.live)
 - **Website:** [https://miniai.live](https://miniai.live)
+- **API:** [https://miniai.live](https://api-service.miniai.live/)
 
 When you report a problem, please include your Bundle Identifier, your iOS and Xcode versions, and a screenshot of the message. This helps us answer you sooner.
 
